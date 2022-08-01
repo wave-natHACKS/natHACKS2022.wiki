@@ -15,5 +15,8 @@
 > * [2022-07-31](https://github.com/wave-natHACKS/natHACKS2022/wiki/2022-07-31)
 > * [2022-08-01](https://github.com/wave-natHACKS/natHACKS2022/wiki/2022-08-01)
 
+## Resources Used
+> 
+
 ## Misc
 > [README](https://github.com/wave-natHACKS/natHACKS2022/blob/main/README.md)
